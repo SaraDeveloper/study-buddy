@@ -1,0 +1,23 @@
+# Godot
+.godot/
+*.translation
+
+# Export artifacts
+export/
+*.apk
+*.aab
+*.ipa
+*.exe
+*.pck
+*.zip
+
+# Python
+__pycache__/
+
+# IDE and OS
+.vs/
+.vscode/settings.json
+.idea/
+.DS_Store
+Thumbs.db
+.claude/settings.local.json
