@@ -1,0 +1,74 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://ui/corner_view.gd" id="v"]
+[ext_resource type="Script" path="res://ui/buddy_spot.gd" id="b"]
+
+[node name="CornerView" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+script = ExtResource("v")
+
+[node name="Bubble" type="PanelContainer" parent="."]
+layout_mode = 0
+offset_left = 90.0
+offset_top = 0.0
+offset_right = 210.0
+offset_bottom = 46.0
+mouse_filter = 2
+
+[node name="TimeLabel" type="Label" parent="Bubble"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_font_sizes/font_size = 24
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="BuddySpot" type="Control" parent="."]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 20.0
+offset_top = 50.0
+offset_right = 280.0
+offset_bottom = 278.0
+script = ExtResource("b")
+moves_window = true
+
+[node name="Buttons" type="VBoxContainer" parent="."]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 2.0
+offset_top = 286.0
+offset_right = 298.0
+offset_bottom = 336.0
+theme_override_constants/separation = 6
+
+[node name="ToggleButton" type="Button" parent="Buttons"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(80, 36)
+layout_mode = 2
+theme_type_variation = &"SmallButton"
+text = "BUTTON_START"
+
+[node name="SkipButton" type="Button" parent="Buttons"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(80, 36)
+layout_mode = 2
+theme_type_variation = &"SmallButton"
+text = "BUTTON_SKIP"
+
+[node name="SwitchButton" type="Button" parent="Buttons"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(80, 36)
+layout_mode = 2
+theme_type_variation = &"SmallButton"
+text = "BUTTON_OPEN"
+
+[node name="HideTimer" type="Timer" parent="."]
+one_shot = true
+
+[node name="HoverTimer" type="Timer" parent="."]
+wait_time = 0.1
+autostart = true

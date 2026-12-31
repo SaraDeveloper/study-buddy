@@ -1,4 +1,4 @@
-# yeChizi
+# study-buddy
 
 A study game for middle and high school students: a flat 2D animal buddy that
 doubles as the study timer. Windows first; other desktops and Android tablets later.

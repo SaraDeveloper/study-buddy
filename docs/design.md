@@ -1,4 +1,4 @@
-# yeChizi design
+# study-buddy design
 
 A study game for middle and high school students. It should be fun and improve focus.
 
@@ -42,9 +42,11 @@ tablets, dog and panda, the 3D island.
 | Decision | Choice |
 |---|---|
 | Cat art | Made by the user in ChatGPT (`docs/art/cat-baby-prompts.md`). Stand-in art until then. |
+| Cat look (changed) | Natural striped ginger kitten, three-quarter sitting view, flat vector without outlines. Four whole heads instead of swappable faces; sits to study with the book on the floor; walks on four legs in side view. The kitten is in the game; until the walking pictures exist, its breaks are relaxing and napping |
 | Egg, hatching, naming | Not in step 1; the next small step |
 | Dimension, platform | Flat 2D, Windows first |
 | Lengths | 25 min study, 5 min break, 15 min break after every 4th session; adjustable |
 | Finished session | Only one that runs to the end. Skipping goes to a short break and does not count |
 | Sleep | A clock jump over 60 s pauses a study session. Breaks simply run out |
 | After a break | The next study session waits for Start |
+| Corner view | The cat sits at the screen edge and faces the middle, with its buttons in front of it. Cat size 50 to 200%, visibility 30 to 100% are settings. The cat runs to the opposite corner when the mouse comes near, unless Alt is held to click it; with that turned off it only fades |

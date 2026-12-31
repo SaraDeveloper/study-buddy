@@ -1,0 +1,78 @@
+[gd_resource type="Resource" script_class="BuddyLook" load_steps=17 format=3]
+
+[ext_resource type="Script" path="res://buddy/buddy_look.gd" id="look"]
+[ext_resource type="Script" path="res://buddy/buddy_piece.gd" id="piece"]
+[ext_resource type="Texture2D" path="res://assets/buddy/cat/baby/final/body_sit.png" id="body"]
+[ext_resource type="Texture2D" path="res://assets/buddy/cat/baby/final/tail.png" id="tail"]
+[ext_resource type="Texture2D" path="res://assets/buddy/cat/baby/final/book.png" id="book"]
+[ext_resource type="Texture2D" path="res://assets/buddy/cat/baby/final/head_happy.png" id="head_happy"]
+[ext_resource type="Texture2D" path="res://assets/buddy/cat/baby/final/head_focused.png" id="head_focused"]
+[ext_resource type="Texture2D" path="res://assets/buddy/cat/baby/final/head_grumpy.png" id="head_grumpy"]
+[ext_resource type="Texture2D" path="res://assets/buddy/cat/baby/final/head_sleepy.png" id="head_sleepy"]
+
+[sub_resource type="Resource" id="p_body"]
+script = ExtResource("piece")
+texture = ExtResource("body")
+width = 103.2
+pivot = Vector2(0.5, 1)
+position = Vector2(10.0, 0.0)
+crop = true
+
+[sub_resource type="Resource" id="p_tail"]
+script = ExtResource("piece")
+texture = ExtResource("tail")
+width = 61.4
+pivot = Vector2(0.85, 0.2)
+position = Vector2(-22.9, -25.0)
+crop = true
+
+[sub_resource type="Resource" id="p_book"]
+script = ExtResource("piece")
+texture = ExtResource("book")
+width = 77.7
+pivot = Vector2(0.5, 0.5)
+position = Vector2(75.0, -5.0)
+crop = true
+
+[sub_resource type="Resource" id="p_head_happy"]
+script = ExtResource("piece")
+texture = ExtResource("head_happy")
+width = 107.2
+pivot = Vector2(0.5959, 0.8032)
+position = Vector2(34.2, -113.6)
+crop = false
+
+[sub_resource type="Resource" id="p_head_focused"]
+script = ExtResource("piece")
+texture = ExtResource("head_focused")
+width = 107.2
+pivot = Vector2(0.5959, 0.8032)
+position = Vector2(34.2, -113.6)
+crop = false
+
+[sub_resource type="Resource" id="p_head_grumpy"]
+script = ExtResource("piece")
+texture = ExtResource("head_grumpy")
+width = 107.2
+pivot = Vector2(0.5959, 0.8032)
+position = Vector2(34.2, -113.6)
+crop = false
+
+[sub_resource type="Resource" id="p_head_sleepy"]
+script = ExtResource("piece")
+texture = ExtResource("head_sleepy")
+width = 107.2
+pivot = Vector2(0.5959, 0.8032)
+position = Vector2(34.2, -113.6)
+crop = false
+
+[resource]
+script = ExtResource("look")
+body = SubResource("p_body")
+tail = SubResource("p_tail")
+book = SubResource("p_book")
+head_happy = SubResource("p_head_happy")
+head_focused = SubResource("p_head_focused")
+head_grumpy = SubResource("p_head_grumpy")
+head_sleepy = SubResource("p_head_sleepy")
+chin_shadow = Rect2(20.4, -122.8, 35.1, 19.6)

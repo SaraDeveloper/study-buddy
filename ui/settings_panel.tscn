@@ -1,0 +1,174 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://ui/settings_panel.gd" id="v"]
+[ext_resource type="Script" path="res://ui/number_stepper.gd" id="m"]
+
+[node name="SettingsPanel" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+script = ExtResource("v")
+
+[node name="Shade" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+color = Color(0.29, 0.196, 0.157, 0.45)
+
+[node name="Center" type="CenterContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+
+[node name="Card" type="PanelContainer" parent="Center"]
+custom_minimum_size = Vector2(420, 0)
+layout_mode = 2
+
+[node name="Rows" type="VBoxContainer" parent="Center/Card"]
+layout_mode = 2
+theme_override_constants/separation = 6
+
+[node name="Title" type="Label" parent="Center/Card/Rows"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 26
+text = "SETTINGS_TITLE"
+horizontal_alignment = 1
+
+[node name="StudyRow" type="HBoxContainer" parent="Center/Card/Rows"]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="Center/Card/Rows/StudyRow"]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "SETTINGS_STUDY"
+
+[node name="StudyStepper" type="HBoxContainer" parent="Center/Card/Rows/StudyRow"]
+unique_name_in_owner = true
+layout_mode = 2
+script = ExtResource("m")
+min_value = 5
+max_value = 120
+step = 5
+
+[node name="ShortBreakRow" type="HBoxContainer" parent="Center/Card/Rows"]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="Center/Card/Rows/ShortBreakRow"]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "SETTINGS_SHORT_BREAK"
+
+[node name="ShortBreakStepper" type="HBoxContainer" parent="Center/Card/Rows/ShortBreakRow"]
+unique_name_in_owner = true
+layout_mode = 2
+script = ExtResource("m")
+min_value = 1
+max_value = 60
+step = 1
+
+[node name="LongBreakRow" type="HBoxContainer" parent="Center/Card/Rows"]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="Center/Card/Rows/LongBreakRow"]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "SETTINGS_LONG_BREAK"
+
+[node name="LongBreakStepper" type="HBoxContainer" parent="Center/Card/Rows/LongBreakRow"]
+unique_name_in_owner = true
+layout_mode = 2
+script = ExtResource("m")
+min_value = 1
+max_value = 60
+step = 1
+
+[node name="Hint" type="Label" parent="Center/Card/Rows"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 15
+text = "SETTINGS_HINT"
+autowrap_mode = 3
+
+[node name="SoundButton" type="CheckButton" parent="Center/Card/Rows"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 48)
+layout_mode = 2
+text = "SETTINGS_SOUND"
+
+[node name="StartInCornerButton" type="CheckButton" parent="Center/Card/Rows"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 48)
+layout_mode = 2
+text = "SETTINGS_START_IN_CORNER"
+
+[node name="CornerRow" type="HBoxContainer" parent="Center/Card/Rows"]
+unique_name_in_owner = true
+layout_mode = 2
+
+[node name="Label" type="Label" parent="Center/Card/Rows/CornerRow"]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "SETTINGS_CORNER"
+
+[node name="CornerOption" type="OptionButton" parent="Center/Card/Rows/CornerRow"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(170, 48)
+layout_mode = 2
+
+[node name="CornerOptions" type="VBoxContainer" parent="Center/Card/Rows"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_constants/separation = 6
+
+[node name="SizeRow" type="HBoxContainer" parent="Center/Card/Rows/CornerOptions"]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="Center/Card/Rows/CornerOptions/SizeRow"]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "SETTINGS_SIZE"
+
+[node name="SizeStepper" type="HBoxContainer" parent="Center/Card/Rows/CornerOptions/SizeRow"]
+unique_name_in_owner = true
+layout_mode = 2
+script = ExtResource("m")
+min_value = 50
+max_value = 200
+step = 25
+suffix = "%"
+
+[node name="VisibilityRow" type="HBoxContainer" parent="Center/Card/Rows/CornerOptions"]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="Center/Card/Rows/CornerOptions/VisibilityRow"]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "SETTINGS_VISIBILITY"
+
+[node name="VisibilityStepper" type="HBoxContainer" parent="Center/Card/Rows/CornerOptions/VisibilityRow"]
+unique_name_in_owner = true
+layout_mode = 2
+script = ExtResource("m")
+min_value = 30
+max_value = 100
+step = 10
+suffix = "%"
+
+[node name="MoveAwayButton" type="CheckButton" parent="Center/Card/Rows/CornerOptions"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 48)
+layout_mode = 2
+text = "SETTINGS_MOVE_AWAY"
+
+[node name="AltHint" type="Label" parent="Center/Card/Rows/CornerOptions"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 15
+text = "SETTINGS_ALT_HINT"
+
+[node name="DoneButton" type="Button" parent="Center/Card/Rows"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 48)
+layout_mode = 2
+text = "BUTTON_DONE"

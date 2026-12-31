@@ -1,0 +1,31 @@
+keys,en
+PHASE_WAITING,Ready when you are
+PHASE_STUDY,Study time
+PHASE_SHORT_BREAK,Break time
+PHASE_LONG_BREAK,Long break
+PHASE_PAUSED,Paused
+BUTTON_START,Start
+BUTTON_PAUSE,Pause
+BUTTON_CONTINUE,Continue
+BUTTON_SKIP,Skip
+BUTTON_TO_CORNER,To corner
+BUTTON_OPEN,Open
+BUTTON_SETTINGS,Settings
+BUTTON_DONE,Done
+TODAY_COUNT,Today: %d
+SETTINGS_TITLE,Settings
+SETTINGS_STUDY,Study (minutes)
+SETTINGS_SHORT_BREAK,Break (minutes)
+SETTINGS_LONG_BREAK,Long break (minutes)
+SETTINGS_SOUND,Sound
+SETTINGS_CORNER,Corner
+SETTINGS_START_IN_CORNER,Start in the corner
+SETTINGS_HINT,New times are used from the next session or break.
+CORNER_TOP_LEFT,Top left
+CORNER_TOP_RIGHT,Top right
+CORNER_BOTTOM_LEFT,Bottom left
+CORNER_BOTTOM_RIGHT,Bottom right
+SETTINGS_SIZE,Cat size
+SETTINGS_VISIBILITY,Cat visibility
+SETTINGS_MOVE_AWAY,Move away from the mouse
+SETTINGS_ALT_HINT,Hold Alt to click or drag the cat in the corner.

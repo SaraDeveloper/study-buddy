@@ -1,0 +1,45 @@
+[gd_scene load_steps=5 format=3]
+
+[ext_resource type="Script" path="res://buddy/buddy.gd" id="1"]
+[ext_resource type="Resource" path="res://buddy/looks/cat_baby.tres" id="2"]
+[ext_resource type="Resource" path="res://buddy/activities/relax.tres" id="3"]
+[ext_resource type="Resource" path="res://buddy/activities/nap.tres" id="4"]
+[ext_resource type="Script" path="res://buddy/break_activity.gd" id="5"]
+
+[node name="Buddy" type="CanvasGroup"]
+texture_filter = 4
+script = ExtResource("1")
+look = ExtResource("2")
+activities = Array[ExtResource("5")]([ExtResource("3"), ExtResource("4")])
+
+[node name="Rig" type="Node2D" parent="."]
+
+[node name="Tail" type="Node2D" parent="Rig"]
+
+[node name="Pose" type="Node2D" parent="Rig/Tail"]
+
+[node name="Sprite" type="Sprite2D" parent="Rig/Tail/Pose"]
+
+[node name="Body" type="Node2D" parent="Rig"]
+
+[node name="Pose" type="Node2D" parent="Rig/Body"]
+
+[node name="Sprite" type="Sprite2D" parent="Rig/Body/Pose"]
+
+[node name="ChinShadow" type="Polygon2D" parent="Rig"]
+color = Color(0.42, 0.2, 0.06, 0.3)
+antialiased = true
+
+[node name="Head" type="Node2D" parent="Rig"]
+
+[node name="Pose" type="Node2D" parent="Rig/Head"]
+
+[node name="Sprite" type="Sprite2D" parent="Rig/Head/Pose"]
+
+[node name="Book" type="Node2D" parent="Rig"]
+
+[node name="Pose" type="Node2D" parent="Rig/Book"]
+
+[node name="Sprite" type="Sprite2D" parent="Rig/Book/Pose"]
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="."]

@@ -1,0 +1,31 @@
+[gd_scene load_steps=7 format=3]
+
+[ext_resource type="Script" path="res://app/main.gd" id="1"]
+[ext_resource type="PackedScene" path="res://ui/window_view.tscn" id="2"]
+[ext_resource type="PackedScene" path="res://ui/corner_view.tscn" id="3"]
+[ext_resource type="PackedScene" path="res://buddy/buddy.tscn" id="4"]
+[ext_resource type="Script" path="res://app/window_modes.gd" id="5"]
+[ext_resource type="Script" path="res://app/chime.gd" id="6"]
+
+[node name="Main" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+script = ExtResource("1")
+
+[node name="WindowView" parent="." instance=ExtResource("2")]
+layout_mode = 1
+
+[node name="CornerView" parent="." instance=ExtResource("3")]
+visible = false
+layout_mode = 1
+
+[node name="Buddy" parent="." instance=ExtResource("4")]
+
+[node name="WindowModes" type="Node" parent="."]
+script = ExtResource("5")
+
+[node name="Chime" type="AudioStreamPlayer" parent="."]
+script = ExtResource("6")

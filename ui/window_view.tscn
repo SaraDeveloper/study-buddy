@@ -1,0 +1,106 @@
+[gd_scene load_steps=5 format=3]
+
+[ext_resource type="Script" path="res://ui/window_view.gd" id="v"]
+[ext_resource type="Script" path="res://ui/buddy_spot.gd" id="b"]
+[ext_resource type="Script" path="res://ui/session_dots.gd" id="d"]
+[ext_resource type="PackedScene" path="res://ui/settings_panel.tscn" id="s"]
+
+[node name="WindowView" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+script = ExtResource("v")
+
+[node name="Background" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+color = Color(1, 0.973, 0.922, 1)
+
+[node name="Content" type="MarginContainer" parent="."]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+theme_override_constants/margin_left = 20
+theme_override_constants/margin_top = 20
+theme_override_constants/margin_right = 20
+theme_override_constants/margin_bottom = 20
+
+[node name="Column" type="VBoxContainer" parent="Content"]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="TopRow" type="HBoxContainer" parent="Content/Column"]
+layout_mode = 2
+
+[node name="TodayLabel" type="Label" parent="Content/Column/TopRow"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="SettingsButton" type="Button" parent="Content/Column/TopRow"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 48)
+layout_mode = 2
+text = "BUTTON_SETTINGS"
+
+[node name="PhaseLabel" type="Label" parent="Content/Column"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_font_sizes/font_size = 26
+horizontal_alignment = 1
+
+[node name="TimeLabel" type="Label" parent="Content/Column"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_font_sizes/font_size = 88
+horizontal_alignment = 1
+
+[node name="SessionDots" type="Control" parent="Content/Column"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 24)
+layout_mode = 2
+mouse_filter = 2
+script = ExtResource("d")
+
+[node name="BuddySpot" type="Control" parent="Content/Column"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 160)
+layout_mode = 2
+size_flags_vertical = 3
+script = ExtResource("b")
+
+[node name="Buttons" type="HBoxContainer" parent="Content/Column"]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="ToggleButton" type="Button" parent="Content/Column/Buttons"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 56)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "BUTTON_START"
+
+[node name="SkipButton" type="Button" parent="Content/Column/Buttons"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 56)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "BUTTON_SKIP"
+
+[node name="SwitchButton" type="Button" parent="Content/Column/Buttons"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 56)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "BUTTON_TO_CORNER"
+
+[node name="SettingsPanel" parent="." instance=ExtResource("s")]
+unique_name_in_owner = true
+visible = false
+layout_mode = 1
